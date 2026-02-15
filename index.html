@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Scale Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <header>
+            <h1>HUMAN SCALE</h1>
+            <p>Relatable measurement conversion tool</p>
+        </header>
+
+        <div class="input-section">
+            <div class="form-group">
+                <label>Input Distance (Meters)</label>
+                <input type="number" id="meters" placeholder="e.g. 100">
+            </div>
+
+            <div class="form-group">
+                <label>Target Object</label>
+                <select id="unit-select">
+                    <option value="30">Blue Whales (30m)</option>
+                    <option value="324">Eiffel Towers (324m)</option>
+                    <option value="0.17">Bananas (0.17m)</option>
+                    <option value="100">Football Fields (100m)</option>
+                    <option value="0.02">Lego Bricks (0.02m)</option>
+                    <option value="8848">Mt. Everest (8848m)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="display-panel">
+            <span class="label">APPROXIMATELY</span>
+            <div id="result-val">0.0</div>
+            <div id="unit-text">Units</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
